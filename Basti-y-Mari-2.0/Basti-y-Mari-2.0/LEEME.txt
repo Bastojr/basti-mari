@@ -1,0 +1,20 @@
+BASTI & MARÍ — VERSIÓN 2.0
+
+1. Descomprime el ZIP completo.
+2. Copia tu archivo de música dentro de la carpeta "music".
+3. Renómbralo exactamente: photograph.mp3
+4. Abre index.html.
+
+ESTA VERSIÓN INCLUYE
+- Paisaje nocturno completo con montañas, lago, flores, luna y nebulosas.
+- Cielo animado con profundidad y respuesta al mouse.
+- Luciérnagas.
+- Barra musical flotante.
+- Contador completo.
+- Galería polaroid sobre una mesa.
+- Línea del tiempo.
+- Carta dentro de un sobre.
+- Árbol que añade luces con los aniversarios.
+- Mensaje especial los días 21.
+- Amanecer y cierre cinematográfico.
+- Mensajes secretos.

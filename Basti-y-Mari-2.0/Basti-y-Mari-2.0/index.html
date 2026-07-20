@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07091d">
+  <title>Basti & Marí — Nuestra historia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky"></canvas>
+
+  <div class="world" aria-hidden="true">
+    <div class="nebula nebula-one"></div>
+    <div class="nebula nebula-two"></div>
+    <div class="moon"></div>
+    <div class="mountains mountains-back"></div>
+    <div class="mountains mountains-front"></div>
+    <div class="lake"></div>
+    <div class="shore"></div>
+    <div class="flowers flowers-left"></div>
+    <div class="flowers flowers-right"></div>
+    <div class="fireflies" id="fireflies"></div>
+  </div>
+
+  <div class="opening" id="opening">
+    <div class="opening-card">
+      <span class="headphones">🎧</span>
+      <p class="eyebrow">Una historia hecha para ti</p>
+      <h1>Ponte los audífonos</h1>
+      <p>La música empieza cuando pulses el botón.</p>
+      <button id="enter">Estoy lista ❤️</button>
+      <button id="silent" class="ghost">Entrar sin música</button>
+    </div>
+  </div>
+
+  <header class="topbar hidden" id="topbar">
+    <div class="music-pill">
+      <button id="musicToggle" aria-label="Reproducir o pausar música">▶</button>
+      <div>
+        <strong>Photograph</strong>
+        <span>Ed Sheeran</span>
+      </div>
+      <div class="progress"><i id="musicProgress"></i></div>
+    </div>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#recuerdos">Fotos</a>
+      <a href="#historia">Historia</a>
+      <a href="#carta">Carta</a>
+      <a href="#final">Final</a>
+    </nav>
+    <button class="nav-heart" id="navHeart">♥</button>
+  </header>
+
+  <main id="experience" class="hidden">
+    <section class="chapter hero" id="inicio">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Capítulo I · El comienzo</p>
+        <h1>Hola, Marí <span>♥</span></h1>
+        <div class="ornament">✦　♥　✦</div>
+        <p class="lead">Hay personas que llegan a tu vida de manera inesperada...</p>
+        <p class="lead">y terminan convirtiéndose en todo.</p>
+
+        <div class="counter-card">
+          <p>Llevamos juntos</p>
+          <div class="counter">
+            <div><b id="years">00</b><span>años</span></div>
+            <div><b id="months">00</b><span>meses</span></div>
+            <div><b id="days">00</b><span>días</span></div>
+            <div><b id="hours">00</b><span>horas</span></div>
+            <div><b id="minutes">00</b><span>minutos</span></div>
+            <div><b id="seconds">00</b><span>segundos</span></div>
+            <button id="counterHeart">♥</button>
+          </div>
+          <small>Desde el 21 de marzo de 2026</small>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#recuerdos">⌄</a>
+    </section>
+
+    <section class="chapter memories" id="recuerdos">
+      <div class="section-title reveal">
+        <p class="eyebrow">Capítulo II</p>
+        <h2>Los recuerdos que guardamos</h2>
+        <p>Cada fotografía es una pequeña puerta para volver a nosotros.</p>
+      </div>
+      <div class="photo-table reveal">
+        <div class="string-lights"></div>
+        <button class="polaroid p1"><img src="img/foto1.jpeg" alt="Nuestro recuerdo 1"></button>
+        <button class="polaroid p2"><img src="img/foto2.jpeg" alt="Nuestro recuerdo 2"></button>
+        <button class="polaroid p3"><img src="img/foto3.jpeg" alt="Nuestro recuerdo 3"></button>
+        <button class="polaroid p4"><img src="img/foto4.jpeg" alt="Nuestro recuerdo 4"></button>
+        <button class="polaroid p5"><img src="img/foto5.jpeg" alt="Nuestro recuerdo 5"></button>
+      </div>
+    </section>
+
+    <section class="chapter timeline-section" id="historia">
+      <div class="section-title reveal">
+        <p class="eyebrow">Capítulo III</p>
+        <h2>El camino que nos trajo hasta aquí</h2>
+      </div>
+      <div class="timeline reveal">
+        <article><i>✦</i><div><span>Nos conocimos</span><p>Una coincidencia que terminó cambiándolo todo.</p></div></article>
+        <article><i>☾</i><div><span>Nos hicimos mejores amigos</span><p>Las conversaciones se volvieron nuestro lugar favorito.</p></div></article>
+        <article><i>✉</i><div><span>Llegaron las primeras cartas</span><p>Palabras pequeñas que escondían sentimientos inmensos.</p></div></article>
+        <article><i>♥</i><div><span>Me enamoré de ti</span><p>Sin prisa, sin obligarlo, de la forma más sincera.</p></div></article>
+        <article><i>∞</i><div><span>21 de marzo de 2026</span><p>El día en que comenzó oficialmente nuestro para siempre.</p></div></article>
+      </div>
+    </section>
+
+    <section class="chapter letter-zone" id="carta">
+      <div class="section-title reveal">
+        <p class="eyebrow">Capítulo IV</p>
+        <h2>Lo que siempre quise decirte</h2>
+      </div>
+
+      <div class="envelope-stage reveal" id="envelopeStage">
+        <button class="envelope" id="envelope">
+          <span class="paper-preview">Para Marí ❤️</span>
+          <span class="env-back"></span>
+          <span class="env-front"></span>
+          <span class="env-flap"></span>
+          <span class="seal">♥</span>
+        </button>
+        <p>Toca el sobre para abrirlo</p>
+      </div>
+
+      <article class="letter hidden" id="letter">
+        <p>Hay personas que llegan a la vida de una forma inesperada y, sin darse cuenta, cambian todo. Así comenzó nuestra historia.</p>
+        <p>Todo empezó con una amistad. Éramos mejores amigos, compartíamos conversaciones, risas y momentos que parecían normales, aunque para mí ya significaban mucho más. Poco a poco, sin que nadie lo notara, empecé a enamorarme de ti.</p>
+        <p>En ese momento tú estabas en una relación, así que sabía que no podía apresurar las cosas. Lo único que podía hacer era estar a tu lado, cuidarte y demostrarte, con pequeños detalles, lo mucho que significabas para mí.</p>
+        <p>Durante casi ocho meses fui escribiendo nuestra historia con gestos sencillos pero sinceros. Cada carta que te entregaba llevaba un pedacito de mi corazón. Cada cariñito en tu espalda era una forma silenciosa de decirte “estoy aquí”.</p>
+        <p>Nunca quise que te enamoraras por obligación ni por insistencia. Solo quería que, si algún día mirabas mi corazón, encontraras en él a alguien que realmente te amaba.</p>
+        <p>Y un día, lo que durante tanto tiempo parecía un sueño comenzó a hacerse realidad. La amistad se transformó en algo mucho más grande.</p>
+        <p class="center date-line">21 de marzo de 2026.</p>
+        <p>Ese día reuní todo el valor que tenía para preguntarte si querías ser mi novia.</p>
+        <p class="center yes">Y dijiste que sí. ❤️</p>
+        <p>Desde ese instante comenzó oficialmente el capítulo más hermoso de nuestra historia. Una historia que nació de una amistad verdadera, creció con paciencia y floreció gracias al amor.</p>
+        <p>Esta página existe para que nunca olvidemos que nuestro amor nació de los pequeños detalles que, con el tiempo, construyeron algo inmenso.</p>
+        <p class="center ending">Porque el resto... todavía lo estamos escribiendo juntos.</p>
+        <p class="signature">Con todo mi amor,<br><b>Bastián ❤️</b></p>
+      </article>
+    </section>
+
+    <section class="chapter tree-section">
+      <div class="tree-card reveal">
+        <div class="love-tree" id="loveTree">
+          <div class="tree-crown"></div>
+          <div class="tree-trunk"></div>
+        </div>
+        <div>
+          <p class="eyebrow">Nuestro árbol</p>
+          <h2>Crecerá con nosotros</h2>
+          <p>Cada aniversario aparecerá una nueva luz entre sus ramas.</p>
+          <div class="anniversary-lights" id="anniversaryLights"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter final" id="final">
+      <div class="final-glow"></div>
+      <div class="final-content reveal">
+        <p class="quote">“Si volviera a vivir mi vida mil veces...<br>mil veces volvería a enamorarme de ti.”</p>
+        <span class="big-heart">♡</span>
+        <h2 id="typedFinal"></h2>
+        <p class="thanks">Gracias por elegir escribir esta historia conmigo.</p>
+        <button id="restart">Volver a vivir nuestra historia</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox hidden" id="lightbox">
+    <button id="closeLightbox">×</button>
+    <img id="lightboxImage" alt="">
+  </div>
+
+  <div class="secret" id="secret"></div>
+  <audio id="music" preload="metadata"><source src="music/photograph.mp3" type="audio/mpeg"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
